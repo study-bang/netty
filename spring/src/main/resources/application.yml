@@ -1,0 +1,5 @@
+spring.application.name: spring
+
+openai:
+  api-key: xxx # 발급받은 API 키(이거 시크릿키, 그대로 있으면 git commit push 안됨. ㅎ)
+  model: gpt-3.5-turbo # 사용할 모델
